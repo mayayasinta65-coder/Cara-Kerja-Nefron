@@ -1,0 +1,8 @@
+{
+  "name": "Remix Lab Maya IPA: Kerja Nefron Ginjal",
+  "description": "Simulasi laboratorium virtual interaktif IPA Kelas 8 tentang cara kerja nefron ginjal, homeostasis cairan tubuh (ADH), serta analisis diabetes melitus, albuminuria, dan gagal ginjal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
